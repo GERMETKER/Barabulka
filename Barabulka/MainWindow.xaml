@@ -5,8 +5,11 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Barabulka"
         mc:Ignorable="d"
-        Title="MainWindow" Height="600" Width="800">
+        WindowState="Maximized"
+        Title="MainWindow" Height="650" Width="800">
+    
     <Grid>
+        
         <Grid.ColumnDefinitions>
             <ColumnDefinition/>
             <ColumnDefinition/>
@@ -14,18 +17,18 @@
             <ColumnDefinition/>
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
+            <RowDefinition Height="80"></RowDefinition>
+            <RowDefinition Height="40"></RowDefinition>
+            <RowDefinition Height="40"></RowDefinition>
+            <RowDefinition Height="40"></RowDefinition>
+            <RowDefinition Height="40"></RowDefinition>
+            <RowDefinition Height="40"></RowDefinition>
+            <RowDefinition Height="40"></RowDefinition>
+            <RowDefinition Height="40"></RowDefinition>
             <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="40"></RowDefinition>
             <RowDefinition Height="Auto"></RowDefinition>
-            <RowDefinition Height="Auto"></RowDefinition>
-            <RowDefinition Height="Auto"></RowDefinition>
-            <RowDefinition Height="Auto"></RowDefinition>
-            <RowDefinition Height="Auto"></RowDefinition>
-            <RowDefinition Height="Auto"></RowDefinition>
-            <RowDefinition Height="Auto"></RowDefinition>
-            <RowDefinition Height="Auto"></RowDefinition>
-            <RowDefinition Height="Auto"></RowDefinition>
-            <RowDefinition Height="Auto"></RowDefinition>
-            <RowDefinition></RowDefinition>
+            <RowDefinition ></RowDefinition>
         </Grid.RowDefinitions>
         <TextBlock TextWrapping="Wrap" Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" TextAlignment="Center">
             <Run FontSize="30" Foreground="Red">Регистрация </Run>
@@ -64,45 +67,53 @@
         </TextBlock>
         <TextBox Grid.Row="10" Grid.Column="1" Grid.ColumnSpan="2" FontSize="30" VerticalScrollBarVisibility="Visible" TextWrapping="Wrap" MaxLines="6">
         </TextBox>
-        <Button Grid.Column="1" Grid.Row="11" Content="Сохранить выбор" Background="#8E9F60" Margin="40, 0" Height="75" FontSize="30"/>
-        <Button Grid.Column="2" Grid.Row="11" Content="Отменить выбор" Background="#FFAF5D44" Margin="40, 0" Height="75" FontSize="30" />
+        <StackPanel Grid.Column="1" Grid.Row="11" VerticalAlignment="Bottom">
+            <Button Grid.Column="1" Grid.Row="11" Content="Сохранить выбор" Background="#8E9F60" Margin="40, 0, 40, 20" Height="75" FontSize="30"/>
+        </StackPanel>
 
-        <TextBlock Grid.Row="1" Grid.Column="0" Grid.RowSpan="6" TextWrapping="NoWrap">
+        <StackPanel Grid.Column="2" Grid.Row="11" VerticalAlignment="Bottom">
+        <Button Grid.Column="2" Grid.Row="11" Content="Отменить выбор" Background="#FFAF5D44" Margin="40, 0, 40, 20" Height="75" FontSize="30" />
+        </StackPanel>
+        
+        <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Hidden" Grid.Row="1" Grid.Column="0" Grid.RowSpan="6">
+            <TextBlock Grid.Row="1" Grid.Column="0" Grid.RowSpan="6" TextWrapping="NoWrap">
             <LineBreak/>
-            <Run FontSize="24">Отзывы на техподдержку</Run>
+            <Run FontSize="24" Text =" Отзывы на техподдержку"></Run>
             <LineBreak/>
-            <Run FontSize="22">Дёмин Александр Ильич</Run>
+            <Run FontSize="22" Text ="   Дёмин Александр Ильич"></Run>
             <LineBreak/>
-            <Run FontSize="14">До него смогли дозвониться</Run>
+            <Run FontSize="14" Text ="     До него смогли дозвониться"></Run>
             <LineBreak/>
-            <Run FontSize="22">Павлов Анатолий Кренделёвич</Run>
+            <Run FontSize="22" Text ="   Павлов Анатолий Кренделёвич"></Run>
             <LineBreak/>
-            <Run FontSize="14">Смог дозвониться до техподдержки за 7 минут</Run>
+            <Run FontSize="14" Text ="     Смог дозвониться до техподдержки за 7 минут"></Run>
             <LineBreak/>
-            <Run FontSize="22">Харитонов Шамиль Ереванович</Run>
+            <Run FontSize="22" Text ="   Харитонов Шамиль Ереванович"></Run>
             <LineBreak/>
-            <Run FontSize="14">Не дозвонился, но решил всё сам!</Run>
+            <Run FontSize="14" Text ="     Не дозвонился, но решил всё сам!"></Run>
             
             
         </TextBlock>
-        
-        <TextBlock Grid.Row="1" Grid.Column="4" Grid.RowSpan="6" TextWrapping="NoWrap" >
+        </ScrollViewer>
+
+        <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Hidden" Grid.Row="1" Grid.Column="4" Grid.RowSpan="6">
+            <TextBlock Grid.Row="1" Grid.Column="4" Grid.RowSpan="6" TextWrapping="NoWrap" >
             <LineBreak/>
             <Run FontSize="24" Text=" Техподдержка"></Run>
             <LineBreak/>
-            <Run FontSize="22" Text="  Дёмин Александр Ильич"></Run>
+            <Run FontSize="22" Text="   Дёмин Александр Ильич"></Run>
             <LineBreak/>
-            <Run FontSize="14">+7 (902) 865-98-66</Run>
+            <Run FontSize="14" Text="     +7 (902) 865-98-66"></Run>
             <LineBreak/>
-            <Run FontSize="22">Жар Агон Адович</Run>
+            <Run FontSize="22" Text="   Жар Агон Адович"></Run>
             <LineBreak/>
-            <Run FontSize="14">+7 (956) 785-87-21</Run>
+            <Run FontSize="14" Text="     +7 (956) 785-87-21"></Run>
             <LineBreak/>
-            <Run FontSize="22">Запальнов Норман Никитич</Run>
+            <Run FontSize="22" Text="   Запальнов Норман Никитич"></Run>
             <LineBreak/>
-            <Run FontSize="14">+7 (960) 464-78-30</Run>
+            <Run FontSize="14" Text="     +7 (960) 464-78-30"></Run>
         </TextBlock>
-
+        </ScrollViewer>
         
         
         
